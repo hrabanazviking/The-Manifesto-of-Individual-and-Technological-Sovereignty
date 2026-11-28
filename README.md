@@ -1,3 +1,7 @@
+![file_00000000751c822f9408ea06f1b23e7f.png](file_00000000751c822f9408ea06f1b23e7f.png)
+
+---
+
 # The Manifesto of Individual and Technological Sovereignty
 
 ### A Declaration of the Proper Boundaries Between Free Individuals and Corporate Power
