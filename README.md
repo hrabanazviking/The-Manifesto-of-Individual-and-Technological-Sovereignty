@@ -1,0 +1,1 @@
+# The-Manifesto-of-Individual-and-Technological-Sovereignty
