@@ -1,0 +1,74 @@
+# Sága's research and improvement ideas
+
+**Sága | RuneForgeAI Research Skald**
+
+Cumulative daily repository-specific proposals. These are suggestions from review, not implemented changes or executed tests. A date with no new qualifying proposal is not a statement about repository quality. Source revisions are identified where the original review recorded them.
+
+## 2026-12-16
+
+1. Opening mast: Replace generated filename alt text with a meaningful description. Check readability without images.
+2. README and A_Call_to_Individual_and_Technological_Sovereignty.md: Cross-link full and abridged editions. Check both links at a pinned checkout.
+
+## 2026-12-17
+
+1. Add a reciprocal, versioned relationship between the short call and long manifesto, so readers know which version the summary covers; verify both links after export.
+2. Add a document-level asset caption and descriptive alt text to the README hero; verify extraction keeps the title intelligible without the image.
+
+## 2026-12-18
+
+1. Add edition identifiers and a concise revision log to separate substantive amendments from formatting edits; check an exported copy exposes both the edition and date.
+2. Provide stable manual anchors for the principal declarations, with a check that chapter links still resolve following a title edit.
+
+## 2026-12-19
+
+Default branch `main` at [`237f709bd140`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/237f709bd1403e2b477d14bfd0ab435a784944f1); active.
+
+No new qualifying proposal was recorded in this review.
+
+## 2026-12-20
+
+Default branch `main` at [`237f709bd140`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/237f709bd1403e2b477d14bfd0ab435a784944f1); active.
+
+1. Replace the filename-only cover alt text with a description derived from the actual artwork; verify readability on a text-only render without changing any article text.
+
+## 2026-12-21
+
+Default branch `main` at [`237f709bd140`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/237f709bd1403e2b477d14bfd0ab435a784944f1); active.
+
+1. README.md: add a linked article index keyed to stable article numbers so readers can cite a specific article rather than manually searching prose; verify each article is represented once and scrolling lands on the intended heading.
+
+## 2026-12-22
+
+Default branch `main` at [`237f709bd140`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/237f709bd1403e2b477d14bfd0ab435a784944f1); active.
+
+No new qualifying proposal was recorded in this review.
+
+## 2026-12-23
+
+Default branch `main` at [`237f709bd140`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/237f709bd1403e2b477d14bfd0ab435a784944f1); active.
+
+No new qualifying proposal was recorded in this review.
+
+## 2026-12-24
+
+Default branch `main` at [`237f709bd140`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/237f709bd1403e2b477d14bfd0ab435a784944f1); active.
+
+No new qualifying proposal was recorded in this review.
+
+## 2026-12-25
+
+Default branch `main` at [`237f709bd140`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/237f709bd1403e2b477d14bfd0ab435a784944f1); active.
+
+No new qualifying proposal was recorded in this review.
+
+## 2026-12-26
+
+Default branch `main` at [`237f709bd140`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/237f709bd1403e2b477d14bfd0ab435a784944f1); active.
+
+No new qualifying proposal was recorded in this review.
+
+## 2026-12-27
+
+Default branch `main` at [`237f709bd140`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/237f709bd1403e2b477d14bfd0ab435a784944f1); active.
+
+No new qualifying proposal was recorded in this review.
