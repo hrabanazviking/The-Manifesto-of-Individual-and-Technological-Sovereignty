@@ -72,3 +72,14 @@ No new qualifying proposal was recorded in this review.
 Default branch `main` at [`237f709bd140`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/237f709bd1403e2b477d14bfd0ab435a784944f1); active.
 
 No new qualifying proposal was recorded in this review.
+
+## 2026-12-28
+
+Default branch `main` at [`a40c3a2f2ad2`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/a40c3a2f2ad2959426299d0a1e0a26a395a8df7b); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code manifesto README and cumulative proposal history.
+
+1. README.md, Article VI and Article XIV: add an optional scenario appendix that distinguishes portable user artifacts from rented execution state at service exit, without changing manifesto text; check two fictional contract examples and label unresolved cases.
+2. README.md, Article XI: add a compact term cross-reference defining collection, retention, export and onward disclosure as separate lifecycle events; validate terminology consistency in a static editorial review.
+
+Limitations: Editorial proposals only; prior article-index and navigation ideas excluded.
