@@ -83,3 +83,14 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code mani
 2. README.md, Article XI: add a compact term cross-reference defining collection, retention, export and onward disclosure as separate lifecycle events; validate terminology consistency in a static editorial review.
 
 Limitations: Editorial proposals only; prior article-index and navigation ideas excluded.
+
+## 2026-12-29
+
+Default branch `main` at [`780d04484be3`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/780d04484be3fe77ddd15c837cd2147dc6925cda); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code manifesto README articles XVII–XIX; prior ledger.
+
+1. README.md, Article XVII: add an optional example of a due-process record containing notice, evidence category, appeal status and correction timestamp, clearly separate from the manifesto's normative text. Check a fictional resolved and unresolved dispute for all fields.
+2. README.md, Articles XVIII–XIX: add a boundary example distinguishing obligations of an individual and legitimate obligations of a service provider in the same fictional exchange; ensure each claim has an identified actor.
+
+Limitations: Editorial maintainability only; no code present.
