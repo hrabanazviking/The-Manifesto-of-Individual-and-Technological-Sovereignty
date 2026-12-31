@@ -111,3 +111,19 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code edit
 
 Coverage note: Editorial proposals only, no code present; fewer than ten to avoid padding.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`d3d7483e572e`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/d3d7483e572e6514694086fd91b5edafaff1eb45); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **README.md Covenant** — Add a separately labeled mapping from covenant statements to corresponding article numbers, allowing one-to-many relationships.
+   - Payoff: Auditable alignment between summary and full text.
+   - Check: Every covenant bullet links at least one article; no text changed.
+2. **README.md Final Declaration** — Offer a plain-text downloadable edition with UTF-8 normalized line endings and a content checksum.
+   - Payoff: Preserves readable copy across platforms.
+   - Check: Compare headings and body content against pinned original.
+
+Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
