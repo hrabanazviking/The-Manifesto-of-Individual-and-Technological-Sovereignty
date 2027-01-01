@@ -127,3 +127,19 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Compare headings and body content against pinned original.
 
 Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`ad2252cc92bb`](https://github.com/hrabanazviking/The-Manifesto-of-Individual-and-Technological-Sovereignty/tree/ad2252cc92bb27782f9f0424bc6a6618709407b0); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **README.md Article IV** — Revocable authorization example: Add an optional fictional admin-access lifecycle illustrating explicit invitation, bounded scope, expiry and revocation separately from ownership.
+   - Payoff: Makes a normative distinction easier to apply.
+   - Check: Review mock grant and expired grant; preserve article text..
+2. **README.md Article VII** — Transparent model choice: Supply a non-normative comparison card for model selection: stated objective, provider limitation, local fallback and uncertainty.
+   - Payoff: Clarifies distinct types of constraint without asserting that alternatives are equivalent.
+   - Check: Review fictional offline and hosted options against the same objective..
+
+Coverage note: 2 qualifying public proposals; bounded sample, no code changes or tests executed.
